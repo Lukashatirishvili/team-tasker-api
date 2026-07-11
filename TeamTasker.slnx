@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TeamTasker.Api/TeamTasker.Api.csproj" />
+  <Project Path="TeamTasker.Application/TeamTasker.Application.csproj" />
+  <Project Path="TeamTasker.Domain/TeamTasker.Domain.csproj" />
+  <Project Path="TeamTasker.Infrastructure/TeamTasker.Infrastructure.csproj" />
+</Solution>
