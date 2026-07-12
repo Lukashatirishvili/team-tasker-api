@@ -1,4 +1,18 @@
+using Microsoft.EntityFrameworkCore;
+using TeamTasker.Infrastructure.Data;
+
 var builder = WebApplication.CreateBuilder(args);
+
+
+string connectionString =
+    builder.Configuration.GetConnectionString("DefaultConnection")
+    ?? throw new InvalidOperationException(
+        "Connection string 'DefaultConnection' was not found.");
+
+builder.Services.AddDbContext<AppDbContext>(options =>
+{
+    options.UseSqlServer(connectionString);
+});
 
 // Add services to the container.
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
