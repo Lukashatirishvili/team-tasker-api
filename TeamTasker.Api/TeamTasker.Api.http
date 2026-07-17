@@ -4,3 +4,12 @@ GET {{TeamTasker.Api_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+POST http://localhost:5093/api/Projects
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "TeamTaskerAPI",
+  "description": "Build the project management API",
+  "ownerid": "439F2F16-3875-47B1-AC94-DA159E7D5F77"
+}
