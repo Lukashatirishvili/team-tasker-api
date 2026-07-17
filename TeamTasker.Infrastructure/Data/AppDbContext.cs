@@ -1,9 +1,10 @@
 using Microsoft.EntityFrameworkCore;
+using TeamTasker.Application.Interfaces;
 using TeamTasker.Domain.Entities;
 
 namespace TeamTasker.Infrastructure.Data;
 
-public class AppDbContext : DbContext
+public class AppDbContext : DbContext, IUnitOfWork
 {
     public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
     {
